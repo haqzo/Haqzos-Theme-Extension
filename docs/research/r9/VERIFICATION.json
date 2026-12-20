@@ -1,0 +1,25 @@
+{
+  "PC": {
+    "extension_hashes": {
+      "Window-Size-Customizer-Pretest20-r9-PC.mod": "55dcd80dd91ce3a620f819d50223e4b2cc202fcb83c909c47a93f2bd7f4b70c1",
+      "Login-Backgrounds-Pretest20-r9-PC.mod": "01a2142a1628cd68b17ab0158310441d5366f60a8be17f1749e0d8de5500d3dc",
+      "Encounter-Counter-Artwork-Pretest20-r9-PC.mod": "4efde2ae5dc74f7a6115e9dccfc8a9ab05777aa79a4f66b7e0909a395c4bd5af",
+      "Transparent-Battle-HUD-Pretest20-r9-PC.mod": "5cfd703a8785fa52cffc4f6a690d72ed5ab246a5fd9689768a4b67c215c0b52e",
+      "Location-HUD-Pretest20-r9-PC.mod": "b4085326e427b61ae6d1f5dec8ecac5fdc444aa839e27d1fbc2163c09830f680"
+    },
+    "extension_targets": 21,
+    "collisions": 0,
+    "runtime": "pending individual R9o compatibility qualification"
+  },
+  "Mobile": {
+    "extension_hashes": {
+      "Login-Backgrounds-Pretest20-r9-Mobile.zip": "060519aabea073661fd2f0c8e615bff06bc95137af5fd0495cd57072a6eb6750",
+      "Transparent-Battle-HUD-Pretest20-r9-Mobile.zip": "19280992656c277e82cd08f94665524ce1d9098938532778d665070dfc37ab72",
+      "Encounter-Counter-Artwork-Pretest20-r9-Mobile.zip": "e3907c78479f9dee5ad5ac29a3a5c33baaf6b56f0c6f44dec1fcb13260786a3c",
+      "Location-HUD-Pretest20-r9-Mobile.zip": "709ea496811c0ccfeb3ea3efb36bbc42d1f0c871860a03625a3ed23888f021f3"
+    },
+    "extension_targets": 16,
+    "collisions": 0,
+    "runtime": "pending individual R9o compatibility qualification"
+  }
+}
